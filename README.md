@@ -4,7 +4,7 @@
 
 **IT Technician → Systems Administration → Cloud Engineering**
 
-I'm building practical skills in enterprise IT infrastructure, systems administration, cloud engineering.
+I'm building practical skills in enterprise IT infrastructure, systems administration and cloud engineering.
 
 ---
 
