@@ -2,9 +2,9 @@
 
 ### I'm Joel Mbuyi,
 
-**IT Technician → Systems Administration → Cloud/DevOps Engineering**
+**IT Technician → Systems Administration → Cloud Engineering**
 
-I'm building practical skills in enterprise IT infrastructure, systems administration, cloud engineering and DevOps.
+I'm building practical skills in enterprise IT infrastructure, systems administration, cloud engineering.
 
 ---
 
@@ -20,23 +20,23 @@ I'm building practical skills in enterprise IT infrastructure, systems administr
 
 - Enterprise IT Support & Systems Administration
 - Linux, Networking & Infrastructure Automation
-- AWS Cloud Engineering & Terraform
-- Docker, Kubernetes & CI/CD
+- Azure Cloud Engineering & Terraform
 - Production Cloud Infrastructure & GitOps
 
 ### Certifications
 
 - In progress: Microsoft 365 Endpoint Administrator (MD-102)
-- Planned: AWS Certified Solutions Architect – Associate
-- Planned: Certified Kubernetes Administrator (CKA)
+- Planned: Azure Administrator Associate (AZ-104)
+- Planned: HashiCorp Certified: Terraform Associate
+- Planned: Azure Security Engineer Associate (AZ-500)
+- 
 
 ### What you'll find here
 
 - Enterprise IT administration lab
 - PowerShell automation projects
 - Windows and Linux infrastructure exercises
-- AWS and Terraform architecture projects
-- Containerisation, CI/CD and Kubernetes projects
+- Azure and Terraform architecture projects
 
 I believe in learning by building, documenting and troubleshooting real-world scenarios.
 
