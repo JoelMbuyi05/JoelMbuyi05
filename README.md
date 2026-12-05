@@ -28,7 +28,7 @@ I'm building practical skills in enterprise IT infrastructure, systems administr
 - In progress: Microsoft 365 Endpoint Administrator (MD-102)
 - Planned: Azure Administrator Associate (AZ-104)
 - Planned: HashiCorp Certified: Terraform Associate
-- Planned: Azure Security Engineer Associate (AZ-500)
+- Planned: Azure Security Engineer Associate (SC-500)
 
 ### What you'll find here
 
