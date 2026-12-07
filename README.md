@@ -1,45 +1,43 @@
-### Hi there 👋 
+### Hi there 👋
 
-### I'm Joel Mbuyi,
+### I'm Joel Mbuyi
 
-**IT Technician → Systems Administration → Cloud Engineering**
+## IT Technician → Systems Administration → Cloud Engineering → Cloud Security
 
-I'm building practical skills in enterprise IT infrastructure, systems administration and cloud engineering.
-
----
+I'm building practical skills in enterprise IT infrastructure, systems administration, cloud engineering and cloud security, and documenting every step.
 
 ### Current focus
 
+- Microsoft Intune, Entra ID and Microsoft 365 endpoint administration
 - Windows Server, Active Directory and Group Policy
-- Microsoft Entra ID, Microsoft 365 and Intune
 - PowerShell and IT infrastructure automation
 - Networking fundamentals and troubleshooting
 - Linux administration, Bash and Git
 
-### My learning path
+### Learning path
 
-- Enterprise IT Support & Systems Administration
-- Linux, Networking & Infrastructure Automation
-- Azure Cloud Engineering & Terraform
-- Production Cloud Infrastructure & GitOps
+- Enterprise IT support and endpoint administration
+- Systems administration: Windows Server, Active Directory, Linux
+- Azure cloud administration
+- Infrastructure as Code with Terraform and CI/CD
+- Cloud security engineering
+- Cloud architecture
 
 ### Certifications
 
 - In progress: Microsoft 365 Endpoint Administrator (MD-102)
+- Planned: Azure Fundamentals (AZ-900)
 - Planned: Azure Administrator Associate (AZ-104)
 - Planned: HashiCorp Certified: Terraform Associate
-- Planned: Azure Security Engineer Associate (SC-500)
+- Planned: Cloud and AI Security Engineer Associate (SC-500)
+- Later: Azure Solutions Architect Expert (AZ-305)
 
-### What you'll find here
+### Featured projects
 
-- Enterprise IT administration lab
-- PowerShell automation projects
-- Windows and Linux infrastructure exercises
-- Azure and Terraform architecture projects
+All projects are personal lab projects built for learning.
 
 I believe in learning by building, documenting and troubleshooting real-world scenarios.
 
 My goal: Become a strong infrastructure and cloud professional who can design, automate, secure and operate reliable enterprise systems.
 
-**📫 Connect**
-[LinkedIn](https://www.linkedin.com/in/joelmbuyi05/) · joelmbuyi700@gmail.com
+📫 Connect: LinkedIn · joelmbuyi700@gmail.com
