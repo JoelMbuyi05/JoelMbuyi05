@@ -1,12 +1,12 @@
-### Hi there 👋
+# Hi there 👋
 
-### I'm Joel Mbuyi
+## I'm Joel Mbuyi
 
-## IT Technician → Systems Administration → Cloud Engineering → Cloud Security
+**IT Technician → Systems Administration → Cloud Engineering → Cloud Security**
 
 I'm building practical skills in enterprise IT infrastructure, systems administration, cloud engineering and cloud security, and documenting every step.
 
-### Current focus
+## Current focus
 
 - Microsoft Intune, Entra ID and Microsoft 365 endpoint administration
 - Windows Server, Active Directory and Group Policy
@@ -14,7 +14,7 @@ I'm building practical skills in enterprise IT infrastructure, systems administr
 - Networking fundamentals and troubleshooting
 - Linux administration, Bash and Git
 
-### Learning path
+## Learning path
 
 - Enterprise IT support and endpoint administration
 - Systems administration: Windows Server, Active Directory, Linux
@@ -23,7 +23,7 @@ I'm building practical skills in enterprise IT infrastructure, systems administr
 - Cloud security engineering
 - Cloud architecture
 
-### Certifications
+## Certifications
 
 - In progress: Microsoft 365 Endpoint Administrator (MD-102)
 - Planned: Azure Fundamentals (AZ-900)
@@ -32,12 +32,12 @@ I'm building practical skills in enterprise IT infrastructure, systems administr
 - Planned: Cloud and AI Security Engineer Associate (SC-500)
 - Later: Azure Solutions Architect Expert (AZ-305)
 
-### Featured projects
+## Featured projects
 
 All projects are personal lab projects built for learning.
 
 I believe in learning by building, documenting and troubleshooting real-world scenarios.
 
-My goal: Become a strong infrastructure and cloud professional who can design, automate, secure and operate reliable enterprise systems.
+**My goal:** Become a strong infrastructure and cloud professional who can design, automate, secure and operate reliable enterprise systems.
 
-📫 Connect: LinkedIn · joelmbuyi700@gmail.com
+Connect: [LinkedIn](https://www.linkedin.com/in/joelmbuyi05/) · [joelmbuyi700@gmail.com](mailto:joelmbuyi700@gmail.com)
